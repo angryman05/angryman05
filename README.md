@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Robert%20Simionescu&fontSize=44&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=angryman05&descSize=16&descAlignY=62" alt="Robert Simionescu banner" width="100%"/>
 
 <a href="https://github.com/angryman05">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&height=40&lines=3rd+year+CS+student+at+UTCN;I+build+websites+for+real+businesses;C+%7C+C%2B%2B+%7C+Java+%7C+Python+%7C+TypeScript" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&height=40&lines=3rd+year+CS+student+at+UTCN;I+build+stuff+for+fun;C+%7C+C%2B%2B+%7C+Java+%7C+Python+%7C+TypeScript" alt="Typing animation" />
 </a>
 
 <br/>
