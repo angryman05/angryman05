@@ -1,24 +1,111 @@
-# 💫 About Me:
-I'm a 3rd year CS student at the Technical Univesity of Cluj-Napoca(TUCN / UTCN).
-# Experience
-I have worked on [andreatoth.ro](https://www.andreatoth.ro/) and now I'm maintaining it.
-<br/>
-I did a remake of my FIRST TECH CHALLENGE team's website(ui and everything) [atomicbots.cnam.ro](https://atomicbots.cnam.ro/)
-<br/>
-I made the Veres bakery website [brutariaveres.ro](https://brutariaveres.ro/)
-<br/>
-Check my other cool public repos!!
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rxbi.05) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/robert-simionescu-49985b387) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:robertsmario21@gmail.com) 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Robert%20Simionescu&fontSize=44&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=angryman05&descSize=16&descAlignY=62" alt="Robert Simionescu banner" width="100%"/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=plastic&logo=cmake&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=plastic&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white)
-# Things I like:3
-![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=plastic&logo=amd&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=plastic&logo=steam&logoColor=white)
+<a href="https://github.com/angryman05">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&height=40&lines=3rd+year+CS+student+at+UTCN;I+build+websites+for+real+businesses;C+%7C+C%2B%2B+%7C+Java+%7C+Python+%7C+TypeScript" alt="Typing animation" />
+</a>
 
-# 📊 GitHub Stats:
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=angryman05&rank_icon=github&custom_title=angryman05%27s%20progress%20so%20far%20%3AD&show_icons=true&include_all_commits=true&theme=vue-dark)](https://github-stats-extended.vercel.app/api?username=angryman05&rank_icon=github&custom_title=angryman05%27s%20progress%20so%20far%20%3AD&show_icons=true&include_all_commits=true&theme=vue-dark)
 <br/>
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=angryman05&langs_count=9&hide_values=true&theme=vue-dark)](https://github-stats-extended.vercel.app/api/top-langs?username=angryman05&langs_count=9&hide_values=true&theme=vue-dark)
 
+<a href="https://linkedin.com/in/robert-simionescu-49985b387"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:robertsmario21@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://instagram.com/rxbi.05"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+
+</div>
+
+---
+
+## About
+
+I'm a third year Computer Science student at the Technical University of Cluj-Napoca (TUCN / UTCN). I like building things that people actually use, from small business websites to robotics team tooling, and I care about clean UI and code that is easy to maintain.
+
+---
+
+## Featured work
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://www.andreatoth.ro/">andreatoth.ro</a></h3>
+      Worked on the site and currently maintaining it.
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://atomicbots.cnam.ro/">atomicbots.cnam.ro</a></h3>
+      Full remake of my FIRST Tech Challenge team's website, UI included.
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://brutariaveres.ro/">brutariaveres.ro</a></h3>
+      Built the website for the Veres bakery.
+    </td>
+  </tr>
+</table>
+
+More of my work is in the pinned repositories below.
+
+---
+
+## Tech stack
+
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=c,cpp,cs,java,py,js,ts,bash,latex&theme=dark)](https://skillicons.dev)
+
+**Web**
+
+[![Web](https://skillicons.dev/icons?i=html,css,react,django&theme=dark)](https://skillicons.dev)
+
+**Databases and backend services**
+
+[![Databases](https://skillicons.dev/icons?i=mysql,sqlite,supabase&theme=dark)](https://skillicons.dev)
+
+**Tools and embedded**
+
+[![Tools](https://skillicons.dev/icons?i=git,cmake,arduino&theme=dark)](https://skillicons.dev)
+
+---
+
+## GitHub stats
+
+<div align="center">
+
+<a href="https://github.com/angryman05">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=angryman05&rank_icon=github&show_icons=true&include_all_commits=true&hide_border=true&theme=vue-dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=angryman05&rank_icon=github&show_icons=true&include_all_commits=true&hide_border=true&theme=vue" />
+    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=angryman05&rank_icon=github&show_icons=true&include_all_commits=true&hide_border=true&theme=vue-dark" />
+  </picture>
+</a>
+<a href="https://github.com/angryman05">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=angryman05&layout=compact&langs_count=8&hide_border=true&theme=vue-dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=angryman05&layout=compact&langs_count=8&hide_border=true&theme=vue" />
+    <img alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=angryman05&layout=compact&langs_count=8&hide_border=true&theme=vue-dark" />
+  </picture>
+</a>
+
+<br/>
+
+<a href="https://github.com/angryman05">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=angryman05&hide_border=true&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=angryman05&hide_border=true&theme=default" />
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=angryman05&hide_border=true&theme=dark" />
+  </picture>
+</a>
+
+</div>
+
+---
+
+## Things I like :3
+
+<img src="https://img.shields.io/badge/AMD-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="AMD"/>
+<img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA"/>
+<img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"/>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" alt="" width="100%"/>
+</div>
